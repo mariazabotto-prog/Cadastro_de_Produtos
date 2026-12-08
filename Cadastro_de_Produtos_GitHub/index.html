@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produtos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="cabecalho">
+            <p class="marca">ESTOQUE FÁCIL</p>
+            <h1>Cadastro de Produtos</h1>
+            <p>Preencha os dados para adicionar um produto ao estoque.</p>
+        </header>
+
+        <section class="cartao">
+            <form action="#" method="post">
+                <div class="campo">
+                    <label for="produto">Nome do produto</label>
+                    <input type="text" id="produto" name="produto" placeholder="Ex.: Teclado sem fio" required>
+                </div>
+
+                <div class="campo">
+                    <label for="codigo">Código do produto</label>
+                    <input type="text" id="codigo" name="codigo" placeholder="Ex.: PROD-001" required>
+                </div>
+
+                <div class="grade">
+                    <div class="campo">
+                        <label for="preco">Preço (R$)</label>
+                        <input type="number" id="preco" name="preco" min="0" step="0.01" placeholder="0,00" required>
+                    </div>
+                    <div class="campo">
+                        <label for="quantidade">Quantidade em estoque</label>
+                        <input type="number" id="quantidade" name="quantidade" min="0" step="1" placeholder="0" required>
+                    </div>
+                </div>
+
+                <div class="grade">
+                    <div class="campo">
+                        <label for="data">Data de cadastro</label>
+                        <input type="date" id="data" name="data" required>
+                    </div>
+                    <div class="campo">
+                        <label for="categoria">Categoria</label>
+                        <select id="categoria" name="categoria" required>
+                            <option value="">Selecione uma categoria</option>
+                            <option value="informatica">Informática</option>
+                            <option value="eletronicos">Eletrônicos</option>
+                            <option value="moveis">Móveis</option>
+                            <option value="papelaria">Papelaria</option>
+                            <option value="outros">Outros</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="descricao">Descrição do produto</label>
+                    <textarea id="descricao" name="descricao" rows="4" placeholder="Descreva as características do produto"></textarea>
+                </div>
+
+                <fieldset class="grupo">
+                    <legend>Produto disponível?</legend>
+                    <label class="opcao"><input type="radio" name="disponivel" value="sim" required> Sim</label>
+                    <label class="opcao"><input type="radio" name="disponivel" value="nao"> Não</label>
+                </fieldset>
+
+                <fieldset class="grupo">
+                    <legend>Formas de venda</legend>
+                    <label class="opcao"><input type="checkbox" name="venda[]" value="unidade"> Unidade</label>
+                    <label class="opcao"><input type="checkbox" name="venda[]" value="atacado"> Atacado</label>
+                    <label class="opcao"><input type="checkbox" name="venda[]" value="online"> Online</label>
+                </fieldset>
+
+                <div class="grade">
+                    <div class="campo">
+                        <label for="cor">Cor do produto</label>
+                        <input type="color" id="cor" name="cor" value="#28777c">
+                    </div>
+                    <div class="campo">
+                        <label for="imagem">Imagem do produto</label>
+                        <input type="file" id="imagem" name="imagem" accept="image/*">
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="fabricante">Site do fabricante</label>
+                    <input type="url" id="fabricante" name="fabricante" placeholder="https://www.exemplo.com">
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail do fornecedor</label>
+                    <input type="email" id="email" name="email" placeholder="fornecedor@exemplo.com">
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha de confirmação</label>
+                    <input type="password" id="senha" name="senha" placeholder="Digite a senha">
+                </div>
+
+                <div class="botoes">
+                    <button type="submit">Cadastrar produto</button>
+                    <button type="reset" class="secundario">Limpar formulário</button>
+                </div>
+            </form>
+        </section>
+        <footer>
+            <p>Estoque Fácil — Controle de produtos</p>
+        </footer>
+    </main>
+</body>
+</html>
